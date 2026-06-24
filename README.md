@@ -1,16 +1,108 @@
-## Hi there 👋
+# Ivan Revchuk
 
-<!--
-**IvanRevchuk85/IvanRevchuk85** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder @ IRV LABS**  
+**Full-Stack Software Engineer**
 
-Here are some ideas to get you started:
+Building software products from idea to production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About
+
+I design, build and launch end-to-end software products: mobile applications, backend systems and cloud infrastructure.
+
+My focus is clean architecture, maintainable code, scalable APIs and production-ready applications.
+
+---
+
+## Core Stack
+
+**Mobile Development**
+
+- Swift
+- SwiftUI
+- UIKit
+- Kotlin
+- Jetpack Compose
+
+**Backend Development**
+
+- Python
+- Django
+- Django REST Framework
+- FastAPI
+- REST API Design
+
+**Databases & Infrastructure**
+
+- PostgreSQL
+- SQLite
+- Redis
+- Docker
+- Nginx
+- Gunicorn
+- Uvicorn
+
+**Tools**
+
+- Xcode
+- Android Studio
+- Git
+- GitHub
+- Postman
+- Swagger / OpenAPI
+- App Store Connect
+- Google Play Console
+
+---
+
+## Featured Projects
+
+### CarPark
+
+Automotive marketplace platform with mobile applications, backend API and admin tools.
+
+**Stack:** Swift, Kotlin, Python, Django, PostgreSQL, Docker
+
+---
+
+### TimeKit
+
+iOS productivity application focused on timers, intervals and clean user experience.
+
+**Stack:** Swift, SwiftUI, StoreKit, App Store Connect
+
+---
+
+### Timer for Work
+
+macOS productivity application for work sessions, breaks and daily planning.
+
+**Stack:** Swift, SwiftUI, macOS, App Store Connect
+
+---
+
+## What I Build
+
+- iOS applications
+- Android applications
+- Backend systems
+- REST APIs
+- Admin panels
+- Cloud-ready services
+- MVPs and production products
+
+---
+
+## Brand
+
+**IRV LABS**  
+From Idea to Production.
+
+---
+
+## Contacts
+
+- GitHub: [IvanRevchuk85](https://github.com/IvanRevchuk85)
+- LinkedIn: [Ivan Revchuk](https://www.linkedin.com/in/ivan-revchuk-8530a6342)
+- Email: ivanrevchuk2017@gmail.com
