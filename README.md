@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="github-banner.png" alt="IRV LABS Banner">
+</p>
+
 # Ivan Revchuk
 
 **Founder @ IRV LABS**  
